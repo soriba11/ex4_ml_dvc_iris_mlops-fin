@@ -1,4 +1,4 @@
-# Exercice 4 – Intégration MLOps complète (DVC + Backblaze B2)
+# ex4_ml_dvc_iris_mlops-fin – Exercice 4 – Intégration MLOps complète (DVC + Backblaze B2)
 
 Ce projet correspond à la correction de l'Exercice 4 du chapitre 4 (DVC) :
 - stockage distant DVC sur **Backblaze B2** (stockage objet compatible S3),
