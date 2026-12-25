@@ -48,8 +48,8 @@ la dernière version du fichier ») et clé d'application restreinte `dvc-ci-key
 
 ```powershell
 dvc remote add -d b2remote s3://mlops-dvc-votrenom-2026/dvc-storage/iris
-dvc remote modify b2remote endpointurl https://s3.us-east-005.backblazeb2.com
-dvc remote modify b2remote region us-east-005
+dvc remote modify b2remote endpointurl https://s3.eu-central-003.backblazeb2.com
+dvc remote modify b2remote region eu-central-003
 git add .dvc/config
 git commit -m "chore: configure B2 remote for DVC"
 ```
@@ -63,7 +63,7 @@ Identifiants **en local uniquement, jamais dans Git** :
 # Option A : variables d'environnement (terminal courant)
 $env:AWS_ACCESS_KEY_ID = "<keyID>"
 $env:AWS_SECRET_ACCESS_KEY = "<applicationKey>"
-$env:AWS_DEFAULT_REGION = "us-east-005"
+$env:AWS_DEFAULT_REGION = "eu-central-003"
 $env:AWS_REQUEST_CHECKSUM_CALCULATION = "when_required"
 $env:AWS_RESPONSE_CHECKSUM_VALIDATION = "when_required"
 
