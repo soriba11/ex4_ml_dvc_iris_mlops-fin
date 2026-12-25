@@ -48,7 +48,7 @@ la dernière version du fichier ») et clé d'application restreinte `dvc-ci-key
 
 ```powershell
 dvc remote add -d b2remote s3://mlops-dvc-votrenom-2026/dvc-storage/iris
-dvc remote modify b2remote endpointurl https://s3.eu-central-003.backblazeb2.com
+dvc remote modify b2remote endpointurl https://s3.us-east-005.backblazeb2.com
 dvc remote modify b2remote region us-east-005
 git add .dvc/config
 git commit -m "chore: configure B2 remote for DVC"
